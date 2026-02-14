@@ -6,11 +6,11 @@ const router = express.Router();
 
 // create a department route
 
-router.post("/create", createDepartment);
+router.post("/", createDepartment);
 
 // get all departments route
 
-router.get("/all", getAllDepartments);
+router.get("/", getAllDepartments);
 
 // get a department by id route
 

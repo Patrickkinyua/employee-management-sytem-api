@@ -1,4 +1,4 @@
-import { Employee } from "../models/user.model";
+import { Employee } from "../models/user.model.js";
 import { Department } from "../models/department.model.js";
 
 
@@ -41,7 +41,7 @@ export const createDepartment = async (req,res) => {
     }
 }
 
-export const getAllDeparmments = async (req,res ) => {
+export const getAllDepartments = async (req,res ) => {
     try {
         const departments = await Department.find();
         return res.status(200).json({
@@ -55,7 +55,7 @@ export const getAllDeparmments = async (req,res ) => {
     }
 }
 
-export const getdepartmentById  = async (req,res) => {
+export const getDepartmentById  = async (req,res) => {
     const {id } = req.params;
     try {
         const department = await Department.findById(id);

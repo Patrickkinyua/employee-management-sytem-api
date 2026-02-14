@@ -3,6 +3,7 @@ import dotenv from 'dotenv';
 import { conectDB } from './config/db.config.js';
 import employeeRoutes from './routes/employee.route.js';
 import departmentRoutes from './routes/department.rooute.js';
+import authRoutes from './routes/user.route.js';
 
 dotenv.config();
 
@@ -13,6 +14,8 @@ app.use(express.json());
 
 app.use('/api', employeeRoutes);
 app.use('/api/departments', departmentRoutes);
+app.use("/auth", authRoutes);
+
 
 
 
